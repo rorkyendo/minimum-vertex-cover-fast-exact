@@ -224,6 +224,10 @@ def bbmc(adj, mask, deg):
     box = [best]
 
     def expand(mask, r):
+        # Cheap bound first: even taking every candidate cannot beat
+        # the incumbent, so skip the colouring entirely.
+        if r + mask.bit_count() <= box[0]:
+            return
         ordered = []
         remaining = mask
         color = 0
