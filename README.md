@@ -6,7 +6,8 @@
 
 Exact minimum vertex cover sizes for batches of up to 64 graphs of up
 to 40 vertices, entered in the make.fun bounty
-[Minimum Vertex Cover: Fast Exact Graph Kernel](https://make.fun/c/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd).
+[Minimum Vertex Cover: Fast Exact Graph Kernel](https://make.fun/c/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+([bounty page](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)).
 Fastest correct entry wins, so the solver is built around Python int
 bitmasks: neighbour unions, intersections and degree counts all run in C.
 
